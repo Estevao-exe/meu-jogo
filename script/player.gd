@@ -11,6 +11,7 @@ enum PlayerState{
 	death
 }
 
+
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 @onready var hitbox_collision_shape: CollisionShape2D = $HitBox/CollisionShape2D
@@ -39,7 +40,6 @@ func _ready() -> void:
 	go_to_idle_state()
 
 func _physics_process(delta: float) -> void:
-
 
 
 	match status:
