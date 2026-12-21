@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://hxs5hhy271ax"]
+
+[ext_resource type="Script" uid="uid://bsaurkp3l6cqu" path="res://script/HUD & UI/menu_introducao.gd" id="1_b7dt3"]
+[ext_resource type="PackedScene" uid="uid://didjymi1tukdf" path="res://cena/game-cenes/tropical.tscn" id="2_bsr5c"]
+
+[node name="MainMenu" type="Control" unique_id=799019833]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b7dt3")
+game_scene = ExtResource("2_bsr5c")
+
+[node name="Fundo" type="ColorRect" parent="." unique_id=366137841]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1254902, 0.34901962, 1, 1)
+
+[node name="Centro" type="CenterContainer" parent="." unique_id=1606983666]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 1.0
+offset_right = -94.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Menu" type="VBoxContainer" parent="Centro" unique_id=400865038]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Centro/Menu" unique_id=1168791008]
+layout_mode = 2
+theme_type_variation = &"GraphFrameTitleLabel"
+text = "Pinguin's halwing"
+
+[node name="Jogar" type="Button" parent="Centro/Menu" unique_id=711003424]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Jogar
+"
+
+[node name="Credito" type="Button" parent="Centro/Menu" unique_id=1160022618]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "credito"
+
+[node name="Sair" type="Button" parent="Centro/Menu" unique_id=1801907024]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Sair
+"
