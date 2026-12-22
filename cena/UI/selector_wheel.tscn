@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bt30nwpf13qhi"]
+
+[ext_resource type="Script" uid="uid://5u1ialuj4uo" path="res://script/HUD & UI/selector_wheel.gd" id="1_2o1i3"]
+[ext_resource type="Script" uid="uid://daao328g1ifra" path="res://script/HUD & UI/wheel_options.gd" id="2_tgudm"]
+[ext_resource type="Texture2D" uid="uid://be46faol4sb7x" path="res://sprites/Sprite/tools.png" id="3_rxnq8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xom8s"]
+resource_name = "Hamer"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(0, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgudm"]
+resource_name = "sla"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(32, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxnq8"]
+resource_name = "ball"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(64, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x1qm0"]
+resource_name = "axe"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(96, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uw5qv"]
+resource_name = "interrogat"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(128, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5cg55"]
+resource_name = "sword"
+atlas = ExtResource("3_rxnq8")
+region = Rect2(160, 0, 32, 32)
+script = ExtResource("2_tgudm")
+metadata/_custom_type_script = "uid://daao328g1ifra"
+
+[node name="SelectorWheel" type="Control" unique_id=2082641658]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2o1i3")
+cor_fundo = Color(0.171, 0.17505, 0.18, 1)
+line_color = Color(0.50534403, 0.5053441, 0.50534403, 1)
+haighlight_color = Color(0.4, 0.4, 0.4, 1)
+option = Array[ExtResource("2_tgudm")]([SubResource("AtlasTexture_xom8s"), SubResource("AtlasTexture_tgudm"), SubResource("AtlasTexture_rxnq8"), SubResource("AtlasTexture_x1qm0"), SubResource("AtlasTexture_uw5qv"), SubResource("AtlasTexture_5cg55")])
