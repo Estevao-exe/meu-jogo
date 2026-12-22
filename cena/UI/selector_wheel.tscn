@@ -5,45 +5,45 @@
 [ext_resource type="Texture2D" uid="uid://be46faol4sb7x" path="res://sprites/Sprite/tools.png" id="3_rxnq8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xom8s"]
-resource_name = "Hamer"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(0, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "Hamer"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tgudm"]
-resource_name = "sla"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(32, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "sla"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rxnq8"]
-resource_name = "ball"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(64, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "ball's"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1qm0"]
-resource_name = "axe"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(96, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "axes"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uw5qv"]
-resource_name = "interrogat"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(128, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "interrogation"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5cg55"]
-resource_name = "sword"
 atlas = ExtResource("3_rxnq8")
 region = Rect2(160, 0, 32, 32)
 script = ExtResource("2_tgudm")
+name = "sword"
 metadata/_custom_type_script = "uid://daao328g1ifra"
 
 [node name="SelectorWheel" type="Control" unique_id=2082641658]
@@ -59,4 +59,7 @@ script = ExtResource("1_2o1i3")
 cor_fundo = Color(0.171, 0.17505, 0.18, 1)
 line_color = Color(0.50534403, 0.5053441, 0.50534403, 1)
 haighlight_color = Color(0.4, 0.4, 0.4, 1)
+outro_radius = 64
+inner_radius = 32
+line_widht = 2
 option = Array[ExtResource("2_tgudm")]([SubResource("AtlasTexture_xom8s"), SubResource("AtlasTexture_tgudm"), SubResource("AtlasTexture_rxnq8"), SubResource("AtlasTexture_x1qm0"), SubResource("AtlasTexture_uw5qv"), SubResource("AtlasTexture_5cg55")])

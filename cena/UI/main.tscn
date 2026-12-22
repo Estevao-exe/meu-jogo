@@ -11,9 +11,7 @@ script = ExtResource("1_ptkvg")
 [node name="Label" type="Label" parent="UI" unique_id=1016758344]
 offset_right = 40.0
 offset_bottom = 23.0
-text = "player equip too"
+text = "Player selecionou: "
 
 [node name="SelectorWheel" parent="UI" unique_id=2082641658 instance=ExtResource("1_vhgxb")]
 line_color = Color(0, 0, 0, 1)
-outro_radius = 64
-inner_radius = 32

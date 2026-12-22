@@ -7,9 +7,9 @@ const SPRITE_SIZE = Vector2(32, 32)
 @export var line_color: Color
 @export var haighlight_color: Color
 
-@export var outro_radius: int = 64
-@export var inner_radius: int = 32
-@export var line_widht: int = 2
+@export var outro_radius: int = 256
+@export var inner_radius: int = 64
+@export var line_widht: int = 4
 
 @export var option: Array[WhellOption]
 
@@ -69,6 +69,7 @@ func _draw():
 					points_inner + points_outer,
 					PackedColorArray([haighlight_color])
 				)
+			
 			
 			var draw_pos = radius_mid * Vector2.from_angle(mid_rads) + offset
 			draw_texture_rect_region(
