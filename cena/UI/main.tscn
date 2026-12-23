@@ -15,3 +15,9 @@ text = "Player selecionou: "
 
 [node name="SelectorWheel" parent="UI" unique_id=2082641658 instance=ExtResource("1_vhgxb")]
 line_color = Color(0, 0, 0, 1)
+
+[node name="LabelTime" type="Timer" parent="UI" unique_id=779856852]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="timeout" from="UI/LabelTime" to="UI" method="_on_label_time_timeout"]

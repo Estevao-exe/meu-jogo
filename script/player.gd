@@ -33,9 +33,13 @@ var jump_count = 0
 @export var max_jump_count = 2
 var direction = 0
 var status: PlayerState
+var inventory: Array[WhellOption] = []
+
+
 
 func _ready() -> void:
 	print("Jogo iniciou")
+	add_item(WhellOption.new())
 
 	go_to_idle_state()
 
@@ -290,3 +294,7 @@ func hit_lethal_area():
 
 func _on_reload_timer_timeout() -> void:
 	get_tree().reload_current_scene()
+
+func add_item(item: WhellOption):
+	inventory.append(item)
+	print("hola", inventory.size())

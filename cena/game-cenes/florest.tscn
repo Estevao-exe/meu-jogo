@@ -14,6 +14,8 @@
 [ext_resource type="Texture2D" uid="uid://cewdlr124rlwm" path="res://tiles/2 - Autumn Forest/Background parts/1 - Leaf_top.png" id="11_w3gbw"]
 [ext_resource type="PackedScene" uid="uid://dyr500b1pjluc" path="res://entidades/level_end.tscn" id="12_68neu"]
 [ext_resource type="PackedScene" uid="uid://brgm3cjtt7spn" path="res://entidades/skeleton.tscn" id="14_xx2uc"]
+[ext_resource type="Script" uid="uid://bauryx58gep4u" path="res://script/HUD & UI/ui.gd" id="15_0jhev"]
+[ext_resource type="PackedScene" uid="uid://bt30nwpf13qhi" path="res://cena/UI/selector_wheel.tscn" id="16_8xbq8"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_obhyd"]
 tile_data = PackedInt32Array(0, 196608, 6, 1, 262144, 6, 2, 262144, 6, 3, 327680, 6)
@@ -224,6 +226,21 @@ position = Vector2(272, 128)
 [node name="Skeleton3" parent="." unique_id=620446334 instance=ExtResource("14_xx2uc")]
 position = Vector2(669, 143)
 
+[node name="UI" type="CanvasLayer" parent="." unique_id=676136923]
+script = ExtResource("15_0jhev")
+
+[node name="Label" type="Label" parent="UI" unique_id=204428806]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="SelectorWheel" parent="UI" unique_id=2082641658 instance=ExtResource("16_8xbq8")]
+line_color = Color(0, 0, 0, 1)
+
+[node name="LabelTime" type="Timer" parent="UI" unique_id=899783026]
+wait_time = 0.5
+one_shot = true
+
 [connection signal="body_entered" from="LevelEnd" to="LevelEnd" method="_on_body_entered"]
+[connection signal="timeout" from="UI/LabelTime" to="UI" method="_on_label_time_timeout"]
 
 [editable path="LevelEnd"]

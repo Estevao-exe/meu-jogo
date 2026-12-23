@@ -88,5 +88,5 @@ func _process(_delta):
 	else:
 		var mouse_rads = fposmod(mouse_pos.angle() * -1, TAU)
 		selection = ceil((mouse_rads / TAU) * (len(option) -1))
-	
+
 	queue_redraw()
